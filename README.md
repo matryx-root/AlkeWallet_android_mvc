@@ -442,27 +442,3 @@ Con Tomcat:
 ```text
 http://localhost:8080/alkewallet-mvc/login
 ```
-
-## Checklist De Entrega
-
-- Proyecto Java Web con Maven.
-- Patron MVC aplicado.
-- Vistas JSP.
-- Controladores Servlet.
-- Logica de negocio en servicios.
-- Persistencia en MySQL con JDBC.
-- Saldo disponible.
-- Depositos.
-- Retiros.
-- Historial de movimientos.
-- Validaciones de negocio.
-- Pruebas unitarias.
-- Archivo WAR generable.
-- Compatible con Tomcat 10+.
-- Codigo listo para subir a GitHub.
-
-## Entregable
-
-Subir el codigo fuente a GitHub y entregar el enlace del repositorio en Moodle.
-
-Se recomienda no subir la carpeta `target`, porque contiene archivos generados por Maven.
