@@ -1,0 +1,9 @@
+target/
+.settings/org.eclipse.m2e.core.prefs
+.metadata/
+*.iml
+.idea/
+*.log
+*.war
+*.class
+local.properties
